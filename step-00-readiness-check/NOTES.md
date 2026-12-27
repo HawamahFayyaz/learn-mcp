@@ -15,7 +15,7 @@ Checked on December 25, 2026, on Windows 11.
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | In progress: fork, clone and diff reading done; commit, tag and push still to do | None |
+| 1. Git and GitHub | Yes | None |
 | 2. The terminal | Yes | None |
 | 3. Reading TypeScript | Yes, after a line-by-line explanation and a second exercise | What is a schema?; What does await do? |
 | 4. HTTP, JSON and APIs | Yes | What are the parts of a request?; Where does the key go? |
